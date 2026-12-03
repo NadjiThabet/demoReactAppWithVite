@@ -8,6 +8,8 @@ function App() {
      <p>
           Current environment: {import.meta.env.VITE_APP_ENV}
      </p>
+
+     <p>next step is to create a user profile page</p>
   </>);
   
 }
