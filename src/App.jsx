@@ -10,6 +10,8 @@ function App() {
      </p>
 
      <p>next step is to create a user profile page</p>
+     <p>add new feature</p>
+
   </>);
   
 }
